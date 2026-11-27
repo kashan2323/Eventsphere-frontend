@@ -1,0 +1,139 @@
+/* Public contact form + admin message inbox */
+
+.contact-hint {
+  display: block;
+  margin-top: 2px;
+  color: var(--muted, #64748b);
+  font-size: 12px;
+}
+
+.contact-msg-body {
+  margin: 14px 0 18px;
+  padding: 16px 18px;
+  border: 1px solid var(--oc3, #cde9e5);
+  border-radius: 12px;
+  background: var(--oc1, #f5fbfa);
+  color: var(--text, #1f2937);
+  font-size: 14px;
+  line-height: 22px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.contact-msg-facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.contact-msg-facts span {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--muted, #64748b);
+}
+
+.contact-msg-facts b {
+  color: var(--text, #1f2937);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0;
+  text-transform: none;
+  overflow-wrap: anywhere;
+}
+
+.contact-msg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.contact-msg-unread {
+  font-weight: 700;
+}
+
+.contact-msg-unread::after {
+  content: "";
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  margin-left: 7px;
+  border-radius: 50%;
+  background: var(--accent-bright, #06b6d4);
+  vertical-align: middle;
+}
+
+.contact-reply-thread {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 6px 0 18px;
+}
+
+.contact-reply-item {
+  padding: 12px 16px;
+  border: 1px solid var(--oc3, #cde9e5);
+  border-left: 3px solid var(--accent, #148f80);
+  border-radius: 10px;
+  background: var(--surface, #ffffff);
+}
+
+.contact-reply-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+  font-size: 12px;
+}
+
+.contact-reply-meta b {
+  color: var(--primary, #084c46);
+}
+
+.contact-reply-meta small {
+  color: var(--muted, #64748b);
+}
+
+.contact-reply-item p {
+  margin: 0;
+  color: var(--text, #1f2937);
+  font-size: 14px;
+  line-height: 21px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.contact-reply-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--muted, #64748b);
+}
+
+.contact-reply-form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--oc3, #cde9e5);
+  border-radius: 10px;
+  background: var(--surface, #ffffff);
+  color: var(--text, #1f2937);
+  font: 500 14px/21px "DM Sans", Arial, sans-serif;
+  letter-spacing: 0;
+  text-transform: none;
+  resize: vertical;
+}
+
+.contact-reply-form textarea:focus {
+  outline: 2px solid var(--accent, #148f80);
+  outline-offset: 1px;
+}
